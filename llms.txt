@@ -11,16 +11,16 @@
 
 - [星座](https://luckystonetw.com/categories/%E6%98%9F%E5%BA%A7/)：36 篇
 - [水晶療癒](https://luckystonetw.com/categories/%E6%B0%B4%E6%99%B6%E7%99%82%E7%99%92/)：28 篇
-- [塔羅](https://luckystonetw.com/categories/%E5%A1%94%E7%BE%85/)：20 篇
+- [塔羅](https://luckystonetw.com/categories/%E5%A1%94%E7%BE%85/)：21 篇
 - [占星學](https://luckystonetw.com/categories/%E5%8D%A0%E6%98%9F%E5%AD%B8/)：13 篇
 - [脈輪](https://luckystonetw.com/categories/%E8%84%88%E8%BC%AA/)：13 篇
+- [占星](https://luckystonetw.com/categories/%E5%8D%A0%E6%98%9F/)：10 篇
 - [能量療癒](https://luckystonetw.com/categories/%E8%83%BD%E9%87%8F%E7%99%82%E7%99%92/)：10 篇
-- [占星](https://luckystonetw.com/categories/%E5%8D%A0%E6%98%9F/)：9 篇
-- [入門指南](https://luckystonetw.com/categories/%E5%85%A5%E9%96%80%E6%8C%87%E5%8D%97/)：6 篇
-- [塔羅實作](https://luckystonetw.com/categories/%E5%A1%94%E7%BE%85%E5%AF%A6%E4%BD%9C/)：6 篇
-- [生命靈數](https://luckystonetw.com/categories/%E7%94%9F%E5%91%BD%E9%9D%88%E6%95%B8/)：6 篇
+- [入門指南](https://luckystonetw.com/categories/%E5%85%A5%E9%96%80%E6%8C%87%E5%8D%97/)：7 篇
+- [塔羅實作](https://luckystonetw.com/categories/%E5%A1%94%E7%BE%85%E5%AF%A6%E4%BD%9C/)：7 篇
+- [生命靈數](https://luckystonetw.com/categories/%E7%94%9F%E5%91%BD%E9%9D%88%E6%95%B8/)：7 篇
+- [星盤入門](https://luckystonetw.com/categories/%E6%98%9F%E7%9B%A4%E5%85%A5%E9%96%80/)：6 篇
 - [塔羅入門](https://luckystonetw.com/categories/%E5%A1%94%E7%BE%85%E5%85%A5%E9%96%80/)：5 篇
-- [星盤入門](https://luckystonetw.com/categories/%E6%98%9F%E7%9B%A4%E5%85%A5%E9%96%80/)：5 篇
 - [塔羅牌義](https://luckystonetw.com/categories/%E5%A1%94%E7%BE%85%E7%89%8C%E7%BE%A9/)：4 篇
 - [水晶礦物](https://luckystonetw.com/categories/%E6%B0%B4%E6%99%B6%E7%A4%A6%E7%89%A9/)：3 篇
 - [礦物保養](https://luckystonetw.com/categories/%E7%A4%A6%E7%89%A9%E4%BF%9D%E9%A4%8A/)：3 篇
